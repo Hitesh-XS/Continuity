@@ -1,5 +1,4 @@
-# Local development database only
-# (run with: docker compose --env-file backend/.env up -d db)
+
 services:
   db:
     image: postgres:16
